@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gws-cli · 个人命令行工具</title>
+<style>
+body{margin:0 auto;max-width:40rem;padding:8vh 6vw;font:17px/1.85 system-ui,sans-serif;color:#20333c;background:#fafbf8}
+header,a{color:#09645b}header{font:bold 1.2rem monospace}h1{font-size:2rem;line-height:1.35}h2{font-size:1.2rem;margin:2rem 0 .4rem}p{margin:.6rem 0}nav{border-top:1px solid #c6d6d0;margin-top:2.5rem;padding-top:1rem;display:flex;gap:1.5rem;flex-wrap:wrap}a{text-underline-offset:.25em}
+</style>
+</head>
+<body>
+<header>gws-cli</header>
+<main>
+<h1>个人命令行工具</h1>
+<p>我用 gws-cli 在自己的电脑上管理 Google Workspace，并通过 rclone 在本机与 Google 云端硬盘之间同步文件。</p>
+<p>这个 OAuth 应用只供我本人使用。它不开放注册，也不向其他人收集数据。</p>
+<h2>为什么需要云端硬盘权限？</h2>
+<p>为了列出文件、查看容量和同步目录，rclone 需要读取文件信息和内容。上传、覆盖或删除文件时，工具会按我执行的命令修改云端数据。</p>
+</main>
+<nav><a href="/privacy/">隐私政策</a><a href="/terms/">使用条款</a><a href="/contact/">联系我</a></nav>
+</body>
+</html>
